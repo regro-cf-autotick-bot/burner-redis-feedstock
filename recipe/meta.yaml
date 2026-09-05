@@ -6,11 +6,11 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/b/burner-redis/burner_redis-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/b/burner-redis/burner_redis-{{ version }}.tar.gz
   sha256: 7474ff092669fd11ef765411572cdafcc3d89b8054aef4ca0617be6d6be4c680
 
 build:
-  number: 0
+  number: 1
 
 requirements:
   build:
